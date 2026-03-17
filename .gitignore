@@ -1,0 +1,38 @@
+# --- Python ---
+.venv/
+**/__pycache__/
+**/*.py[cod]
+
+# --- Node / Next.js ---
+**/node_modules/
+**/.next/
+**/dist/
+**/build/
+
+# --- Logs & temp ---
+*.log
+*.tmp
+*.temp
+ts_errors.txt
+ts_errors.log
+
+# --- Local env files ---
+.env
+.env.*
+!.env.example
+
+# --- IDE / OS ---
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# --- Demo assets not needed in repo ---
+PRESENTATION.md
+presentation.html
+/*.png
+*_dashboard_*.png
+media__*.png
+
+# --- Optional model artifacts ---
+backend/*.pt

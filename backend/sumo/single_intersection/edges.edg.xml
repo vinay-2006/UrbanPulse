@@ -1,0 +1,10 @@
+<edges>
+  <edge id="N2J1" from="nN" to="J1" numLanes="1" speed="13.9"/>
+  <edge id="S2J1" from="nS" to="J1" numLanes="1" speed="13.9"/>
+  <edge id="E2J1" from="nE" to="J1" numLanes="1" speed="13.9"/>
+  <edge id="W2J1" from="nW" to="J1" numLanes="1" speed="13.9"/>
+  <edge id="J12N" from="J1" to="nN" numLanes="1" speed="13.9"/>
+  <edge id="J12S" from="J1" to="nS" numLanes="1" speed="13.9"/>
+  <edge id="J12E" from="J1" to="nE" numLanes="1" speed="13.9"/>
+  <edge id="J12W" from="J1" to="nW" numLanes="1" speed="13.9"/>
+</edges>

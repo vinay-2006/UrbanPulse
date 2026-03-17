@@ -1,0 +1,6 @@
+# Optional integrations (install only if needed)
+# YOLOv8 detector backend for /vision/analyze
+ultralytics
+
+# SUMO TraCI runtime adapter
+traci
